@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+ENV/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Databases
+*.sqlite
+*.db
+
+# Environment variables / Secrets
+.env
+
+# Application logs
+*.log
